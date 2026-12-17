@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/go-logr/logr v1.4.4
 	github.com/google/go-containerregistry v0.22.1
-	golang.org/x/term v0.48.0
+	golang.org/x/term v0.49.0
 	sigs.k8s.io/yaml v1.6.0
 )
 
@@ -18,6 +18,6 @@ require (
 	github.com/sirupsen/logrus v1.9.4 // indirect
 	go.yaml.in/yaml/v2 v2.4.2 // indirect
 	golang.org/x/sync v0.22.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	gotest.tools/v3 v3.5.2 // indirect
 )
